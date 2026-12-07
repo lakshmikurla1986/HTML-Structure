@@ -1,0 +1,23 @@
+body{
+    background-color:rgb(249, 175, 229);
+    font-family: Arial, sans-serif;
+    background-image:linear-gradient(to right, rgb(255, 182, 240), lightblue, lightgreen);
+    background-repeat:no-repeat;}
+   .star{ 
+    width:100px;
+    height:100px;
+    background-color:yellow;
+    border-radius: 50px;
+    animation:chaitanya 2s infinite alternate;}
+
+ @keyframes chaitanya{
+        0%{background-color:yellow;width: 100px;height:100px}
+        25%{background-color:pink;width: 150px;height:150px}
+        50%{background-color:blue;width: 200px;height:200px}
+        75%{background-color:green;width: 250px;height:250px}
+        100%{background-color:red;width: 300px;height:300px}
+
+    }
+
+
+    
