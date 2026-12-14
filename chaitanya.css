@@ -1,0 +1,27 @@
+h1+p{
+    background-color:aquamarine;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size:40px;
+    border-radius:8px;
+    color:pink;
+    text-shadow: 5px -5px orange;
+    }
+ul>li{
+    list-style: none;
+    background-color:rgb(188, 49, 72);
+    color:aquamarine;
+}
+ul li:nth-child(3){
+    background-color:blanchedalmond;
+    color:purple;
+}
+.desc::first-letter{
+    font: size 200px;
+    color:burlywood;
+
+}
+a:hover{
+    background-color:rosybrown;
+    color:blanchedalmond
+    
+}
